@@ -1,0 +1,19 @@
+{
+  "workId": "1",
+  "alice": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "bob": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "hashes": [
+    "0x05d236ce1800b487b0233328067ba9156043c650f6462d7c1f7ce50a782ca2c3",
+    "0x0c4f53f46743020580ecca0f1d6088d891c4a22d5d4aad45331eb06267accba1"
+  ],
+  "transactions": [
+    "0x339e6b0208311e3b5e14793bf1bfe8a311449c2b1c3712bdff08785a7217cab0",
+    "0x7f5c071c4ec597fd5d37df99f847564e51412a32b4c1360574f6bbb85a458c9d",
+    "0x884f54730c1258d2d17ad8a652491d672f56ec22ed422e5d59a1c874c22d0156"
+  ],
+  "receiptStatus": [
+    1,
+    1,
+    0
+  ]
+}

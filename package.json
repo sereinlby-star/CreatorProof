@@ -1,0 +1,35 @@
+{
+  "name": "creatorproof",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "compile": "uv run python scripts/compile_contract.py",
+    "test:contract": "uv run pytest -q",
+    "chain": "hardhat node --network local --hostname 127.0.0.1",
+    "deploy": "node scripts/deploy.mjs",
+    "dev": "vite frontend --host 127.0.0.1",
+    "build": "tsc -p frontend/tsconfig.json && vite build frontend",
+    "test:e2e": "playwright test",
+    "start": "node scripts/start.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "hardhat": "3.1.9",
+    "tailwindcss": "^4.1.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.0"
+  }
+}
